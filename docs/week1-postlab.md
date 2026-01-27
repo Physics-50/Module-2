@@ -10,3 +10,5 @@ Since this week is an intermediate week in lab, you will have a checkpoint due o
 ## Mini-questions:
 
 And to double-check, make sure you have finished all of this week's mini-questions by [checking here](mini-questions#week-1){:target="_blank"}.
+
+<h2 style="text-align:left;">[Previous: During Lab](week1-during-lab)</h2> 

@@ -96,3 +96,7 @@ To make sure you've understood these ideas, please complete the following mini-q
 --------------------------------------------------- --> 
 
 Graph your data and fit a line to it using [the Physics 50 fitting routine](https://physics.hmc.edu/fitter){:target="_blank"}. Use the fit results to evaluate the quality of your data set.  If you are satisfied with it, calculate a final result for $$d\pm \delta d$$ based on the slope of the best-fit line and its uncertainty.
+
+
+<h2 style="text-align:left;">[Previous: Pre-Lab](week1-prelab)</h2> 
+<h2 style="text-align:right;">[Next: Post-Lab](week1-postlab)</h2>

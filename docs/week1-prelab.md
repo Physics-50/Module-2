@@ -131,3 +131,5 @@ There's an added power to treating the data set as a whole in this way.  First, 
 <img src="images/x_vs_L_offset.png" alt="basic setup" width="400" style="display: block; margin-left: auto; margin-right: auto; width: 80%;" /> -->
 
 At the end of this week you should have a graph and weighted fit similar to the one above but constructed from your own carefully-taken data.  You should use the fit results to evaluate the quality of your data set, and if you are satisfied with it you should calculate a final result for $$d\pm \delta d$$ based on the slope of the best-fit line and its uncertainty. 
+
+<h2 style="text-align:right;">[Next: During Lab](week1-during-lab)</h2>
