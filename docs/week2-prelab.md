@@ -28,4 +28,4 @@ If we shine a red laser through an unpowered LCD panel, the red light can transm
 <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScJSe1HXQlHtpjEAGBMD8XrU6Ih5MUk9bq8BC3PBYkPJXcddw/viewform?embedded=true" width="640" height="400" frameborder="0" marginheight="0" marginwidth="0">Loading…
 </iframe>
 
-
+<h2 style="text-align:right;">[Next: During Lab](week2-during-lab)</h2>

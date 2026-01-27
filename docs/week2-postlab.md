@@ -10,3 +10,5 @@
   + Friday sections:  report due Tuesday at 10 p.m.  
 
 And make sure you have finished all of this week's mini-questions before lab by [checking here](mini-questions#week-2){:target="_blank"}.
+
+<h2 style="text-align:left;">[Previous: During Lab](week2-during-lab)</h2>

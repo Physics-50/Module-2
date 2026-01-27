@@ -58,3 +58,6 @@ Now mount the LCD on your optical rail and shine your laser through the LCD (ref
 The LCD array is $$4.000$$ cm wide and $$3.000$$ cm tall. You can use the pixel spacing and the physical dimensions of the array to determine the number of pixels horizontally and vertically (with uncertainties).
 
 Finally, use a diffraction grating, the LCD panel, and/or your phone screen to explore what a diffraction pattern looks like when light is _reflected_ rather than transmitted off a periodic array.  What about when light shines on the periodic array _at an angle_ and is reflected? Get creative with paper, tape, and mounts to view the reflected patterns as best you can!  You could also do some internet research to help make sense of what you are seeing.  This portion of the lab might give you some ideas for a tech report at the end of the semester.
+
+<h2 style="text-align:left;">[Previous: Pre-Lab](week2-prelab)</h2> 
+<h2 style="text-align:right;">[Next: Post-Lab](week2-postlab)</h2>
