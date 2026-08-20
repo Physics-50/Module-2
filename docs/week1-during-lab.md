@@ -43,7 +43,7 @@ The distance $$x$$ between the central laser spot and the first interference max
 
 ### Exploratory Measurements
 
-As in the last module, you should first perform some exploratory measurements and record them in your data sheet assigned from Google Classroom.
+As in the last module, you should first perform some exploratory measurements and record them in your assigned data sheet.
 
 **Please take careful note that these first measurements are just intended as a very quick exploration. We want to make sure you have time to do a careful study in the later part of today's lab. For this first exploration please just take one quick measurement at each setting, as suggested. The settings can be approximate, and you do not need to estimate uncertainties. You are just trying to work out whether the measurement is sensitive to each parameter or not.**
 
@@ -53,7 +53,7 @@ To get started, quickly find the $$L$$ value required to produce an $$x$$ value 
 
 Now quickly vary several aspects of the setup to learn which ones do and do not significantly change your results for $$L$$.  Settings that do not change the result probably do not need to be carefully tuned.  Settings that do change the result significantly need to be reset (carefully!) between individual trials in data-taking, so that instead of causing an unknown systematic error they cause a (hopefully small!) random error in your final result.  For explorations 1-3 below, **repeated trials are not necessary** to give you a rough idea of your measurement's sensitivity to each factor.
 
-1. First, focus on the angle of the diffraction grating, which ideally should be exactly perpendicular to the laser beam. Perhaps you might not notice if it were off by angles up to $$\pm 5^{\circ}$$ (though this is actually pretty noticeable if you are paying attention). How important is this? To answer this question, first carefully set the diffraction grating perpendicular to the laser beam. You can do this by looking at the dim beam reflected by the diffraction grating. Adjust the diffraction grating -- loosening the set screw that holds its mounting post and rotating it about a vertical axis -- so that the reflected beam retraces the incident beam (at least in the horizontal direction) by adjusting the diffraction grating until a spot from the reflected beam is visible on or just above/below the laser itself. Speak to your instructor if unclear and **remember never to put your eye in the path of a laser beam**. Measure $$L$$ required for $$x=10$$ cm under these conditions. Now purposefully "wiggle" the grating by adjusting the angle of the grating to $$\approx 5^{\circ}$$ relative to the perpendicular; you can get a rough idea of the angle using a protractor held above the center of the grating. Measure $$L$$ again.  Now repeat the test with the grating rotated by $$\approx 5^{\circ}$$ relative to the perpendicular in the other direction.
+1. First, focus on the angle of the diffraction grating, which ideally should be exactly perpendicular to the laser beam. You might not notice if it were off by angles up to $$\pm 5^{\circ}$$ (though this is actually pretty noticeable if you are paying attention). How important is this? To answer this question, first carefully set the diffraction grating perpendicular to the laser beam. You can do this by looking at the dim beam reflected by the diffraction grating. Adjust the diffraction grating -- loosening the set screw that holds its mounting post and rotating it about a vertical axis -- so that the reflected beam retraces the incident beam (at least in the horizontal direction), until a spot from the reflected beam is visible on or just above/below the laser itself. Speak to your instructor if unclear and **remember never to put your eye in the path of a laser beam**. Measure $$L$$ required for $$x=10$$ cm under these conditions. Now purposefully "wiggle" the grating by adjusting the angle of the grating to $$\approx 5^{\circ}$$ relative to the perpendicular; you can get a rough idea of the angle using a protractor held above the center of the grating. Measure $$L$$ again.  Now repeat the test with the grating rotated by $$\approx 5^{\circ}$$ relative to the perpendicular in the other direction.
   
 2. Distance from laser to diffraction grating: Change it by $$\pm$$ 1 cm and record how $$L$$ changes.
 
@@ -65,7 +65,7 @@ If you can think of other factors that might unintentionally influence your resu
 
 ### Careful Measurements to Find $$d$$
 
-**Please go to the second sheet in your assigned Google Sheet. Week 1: Part 2 (Careful Data) which includes a template for the second half of this week's lab.**
+**Please go to the second sheet in your assigned Google Sheet, Week 1: Part 2 (Careful Data), which includes a template for the second half of this week's lab.**
 
 Armed with a clear idea of which factors you need to carefully control (to reduce systematic error) and reset between trials (to randomize remaining error)... you are ready for the careful determination of $$d$$ that should take the bulk of your time in lab this week.
 
